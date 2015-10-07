@@ -18,5 +18,6 @@ _A lot of placeholders / things not working.Still a lot of job to do._
 
 3. **_Get in touch_**
  * _Here on GitHub of course: [KoKsMAN](https://github.com/KoKsMAN) and [Nak0o0](https://github.com/Nak0o0)._
+ * _In our [Reddit](https://www.reddit.com/user/KoKsM4N)_
  * _In our e-mail address: contact[dot]spacecolonists[at]gmail.com._
  * _In our Twitter page(UNDER CONSTRUCTION) [@SpaceColonists](https://twitter.com/SpaceColonists)._
