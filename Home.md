@@ -16,7 +16,7 @@ A lot of placeholders / things not working. - Still a lot of job to do.
  * [Space Colonists Hub](http://koksman.github.io/SpaceColonistsHub/)
    
 
-3. Where you will find us?
+3. Get in touch
  * Here on GitHub of course: [KoKsMAN](https://github.com/KoKsMAN) and [Nak0o0](https://github.com/Nak0o0)
  * In our e-mail address: contact[dot]spacecolonists[at]gmail.com 
  * In our Twitter page(UNDER CONSTRUCTION) [@SpaceColonists](https://twitter.com/SpaceColonists) 
