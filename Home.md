@@ -12,11 +12,13 @@ _Space Colonists is java script incremental game prototype.The game is set in fu
 _A lot of placeholders / things not working.Still a lot of job to do._
 
 2. **_Where you will find our work?_**
+
  * _[Space Colonists Game](http://spacecolonists.me/)._
  * _[Space Colonists Hub](http://koksman.github.io/SpaceColonistsHub/)._
    
 
 3. **_Get in touch_**
+
  * _Here on GitHub of course: [KoKsMAN](https://github.com/KoKsMAN) and [Nak0o0](https://github.com/Nak0o0)._
  * _In our [Reddit](https://www.reddit.com/user/KoKsM4N)_
  * _In our e-mail address: contact[dot]spacecolonists[at]gmail.com._
