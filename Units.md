@@ -16,7 +16,7 @@ Let's take a look in units.
   * _Robotics Factories_ 
   * _Cybernetics Labs_ 
 
-3. **Energy Tab** (As above, you need credits **_only for the first unit_** , the rest you buy them with energy.
+3. **Energy Tab** (As above, you need credits **_only for the first unit_** , the rest you buy them with energy.)
   * _Battery Packs_ (CREDITS)
   * _Solar Panels_
   * _Solar Panel Farms_
@@ -25,7 +25,7 @@ Let's take a look in units.
   * _Fusion Reactors_ 
   * _Uranium Reactors_ 
 
-4. **Uranium Tab** (As the two above, you need credits **_only for the first unit_** , the rest you buy them with uranium.
+4. **Uranium Tab** (As the two above, you need credits **_only for the first unit_** , the rest you buy them with uranium.)
   * _Mining Bots_ (CREDITS)
   * _Uranium Smelters_
   * _Uranium Refineries_
