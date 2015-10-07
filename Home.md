@@ -8,7 +8,7 @@
 **_What is the Space Colonists?_**
 
 _New game prototype aspiring to be full game in the future._
-_Space Colonists is java script incremental game prototype.The game is set in future universe exploration theme. There are 4 simple resources which player can collect. They work in relation to each other. Units prices and resource generation are not final and some of them are set to default for now. Same goes for achievements. New units appear when player buys one of the previous unit._
+_Space Colonists is a Javascript incremental | idle game project.The game is set in future universe exploration theme. There are 4 simple resources which player can collect. They work in relation to each other. Units prices and resource generation are not final and some of them are set to default for now. Same goes for achievements. New units appear when player buys one of the previous unit._
 _A lot of placeholders / things not working.Still a lot of job to do._
 
 **_Where you will find our work?_**
